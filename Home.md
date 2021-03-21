@@ -8,18 +8,20 @@ Esta práctica se ha realizado dentro de la asignatura Tipología y ciclo de vid
 
 La actividad ha sido realizada de manera conjunta por Eleazar Morales Díaz y Susana Vila Melero.
 
-## Ficheros del código fuente
+## Código fuente
+* `./get_all_katas_ids.py`: Script que obtiene todos los ids de las katas de programación que se encuentran en el servicio web [Codewars](https://www.codewars.com/) y los almacena en el fichero `data/katas.txt`.
+* `./get_all_katas_data.py`: Script que lee el fichero `data/katas.txt`, en el cual obtiene los ids con los que extrae la información de estadísticas para cada una de las katas. Cada kata se escribe en un registro del fichero `data/katas.csv` en donde cada columna se separa con la combinación de caracteres `;;`. Esta decisión ha sido necesaria pues tras obtener en un primer intento todas las katas descubrimos que 3 de ellas poseían el caracter `;`, lo cual rompía el sistema de separación de columnas original.
+* `src/library.py`: Clase de ayuda con métodos estáticos para realizar el raspado de los ids de las katas de una página en concreto. De cada página podemos extraer 30 ids de katas diferentes.
+* `src/codewars_scrapper.py`: Clase de ayuda con métodos estáticos para obtener toda la información de un kata en específico.
+* `src/kata_stats.py`: Conjuntos de clases que generan los objetos kata con sus estadísticas. `KataComplexity`, `LanguageCompletions` y `KataStats`.
 
-* src/main.py: .
-* src/generate_csv.py: 
-* src/library.py:
-* src/kata_stats.py:
-* src/codewars_scrapper.py: 
+## Datos
+* `data/katas.csv`: dataset con la información a detalle de cada kata.
+* `data/katas.txt`: dataset con los ids de todas las katas que existen en la plataforma en el momento del raspado.
 
-## Ficheros de salida
-
-* csv/katas.csv: dataset con la información obtenida
-* pdf/Practica1.pdf: reporte final de la práctica
+## Documentación
+* `docs/Practica1.rmd`: reporte final de la práctica en formato RMarkdown.
+* `docs/Practica1.pdf`: reporte final de la práctica en formato PDF.
 
 ## Recursos
 
